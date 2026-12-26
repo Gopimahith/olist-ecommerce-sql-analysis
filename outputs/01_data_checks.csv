@@ -1,0 +1,10 @@
+check_name,value
+All orders,99441.0
+Delivered orders,96478.0
+Repeated order ids,0.0
+Delivered orders with no delivery date,8.0
+Products with no category,610.0
+Orders with more than one review,547.0
+Sold value incl. freight (BRL),15424463.65
+Paid value (BRL),15422461.77
+Difference (% of sold),0.013
